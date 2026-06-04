@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# Archivos de usuario
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Configuración local
+*.cache
+
+# Paquetes NuGet restaurados automáticamente
+packages/
+
+# Logs
+*.log
